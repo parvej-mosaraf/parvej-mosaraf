@@ -81,3 +81,8 @@ An **Internet of Things & Robotics Engineering** scholar specializing in **Embed
   <a href="https://www.credly.com/badges/df0fba09-744c-4f21-a897-142ab4bc17ef/public_url" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" width="110" alt="CCNA Badge">
   </a>
+* **CCNA: Switching, Routing, and Wireless Essentials** — CISCO
+  <br>
+  <a href="https://www.credly.com/badges/82b3c8b5-26fa-4d61-8718-a4ab0cdc89f5/public_url" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" width="110" alt="CCNA Badge">
+  </a>
