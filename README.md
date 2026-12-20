@@ -1,7 +1,7 @@
 # Hi there, I'm Md. Parvej Mosaraf
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-parvej-mosaraf-444b13325)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pmjside@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parvejmosaraf.official@gmail.com)
 [![GitHub Portfolio](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/parvej-mosaraf)
 
 An **Internet of Things & Robotics Engineering** scholar specializing in **Embedded Systems, Real-Time Operating Systems (RTOS), Systems Programming, and Mobile Application Architecture**. Experienced in developing low-latency IoT frameworks, custom language transpilers, cross-platform mobile systems, and interactive 3D graphics applications.
