@@ -30,15 +30,6 @@ An **Internet of Things & Robotics Engineering** scholar specializing in **Embed
 
 ---
 
-### 🦀 BBash — Bangla Script Shell Transpiler
-**Tech Stack:** `Rust` | `Compiler Design` | `POSIX Shell` | `Regex`
-* **Custom Transpiler Engine**: Engineered a source-to-source transpiler in Rust that converts native Bangla scripts into executable POSIX-compliant Bash code.
-* **AST Control Parser**: Built a stack-based parser (`ControlParser`) to handle nested control flows, including conditional blocks (`যদি ... নতুবা`) and loops (`প্রতিটিরজন্য`).
-* **Unicode Identifier Mangling**: Implemented identifier mangling (`mangle_identifier`) to transform native Bangla variable strings into valid Bash identifiers while preserving source code readability.
-* 📁 [View Project Repository](https://github.com/parvej-mosaraf)
-
----
-
 ### 📱 Track the Bus — Real-Time University Transit App
 **Tech Stack:** `Flutter` | `Dart` | `Firebase Firestore` | `Google Maps API`
 * **Sub-Second Synchronization**: Integrated Flutter with Cloud Firestore real-time snapshot listeners to deliver live vehicle marker updates on Google Maps with sub-second latency.
